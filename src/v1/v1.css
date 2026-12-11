@@ -12,6 +12,8 @@
   --gutter: clamp(16px, 5vw, 56px);
   --margin-x: clamp(20px, 9vw, 120px);
   --line: 32px;
+  --book: 1400px;
+  --shift: max(0px, calc((100vw - var(--book)) / 2));
 
   color-scheme: light;
 }
@@ -56,7 +58,7 @@ a { color: inherit; }
   position: fixed;
   top: 0;
   bottom: 0;
-  left: var(--margin-x);
+  left: calc(var(--shift) + var(--margin-x));
   width: 2px;
   background: var(--margin);
   opacity: 0.55;
@@ -71,6 +73,7 @@ a { color: inherit; }
   padding-left: calc(var(--margin-x) + var(--gutter));
   padding-right: var(--gutter);
   max-width: 1180px;
+  margin-left: var(--shift);
 }
 
 /* ---------- Nav ---------- */
